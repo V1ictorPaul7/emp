@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <title>Add Employee</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+    <header>
+        <h1>Add New Employee</h1>
+        <a href="{{ url_for('index') }}" class="btn-sm">← Back</a>
+    </header>
+
+    <main>
+        <form method="POST">
+            <label>Name:</label>
+            <input type="text" name="name" required>
+
+            <label>Department:</label>
+            <input type="text" name="department" required>
+
+            <label>Position:</label>
+            <input type="text" name="position" required>
+
+            <label>Salary:</label>
+            <input type="number" step="0.01" name="salary" required>
+
+            <button type="submit" class="btn">Add Employee</button>
+        </form>
+    </main>
+</body>
+</html>
